@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How it works · Meer Commerce Pin Scheduler</title><meta name="description" content="Meer Commerce Pin Scheduler — internal tool that schedules our own product images to our own Pinterest boards."><link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="wrap"><a class="brand" href="index.html"><img src="icon.svg" alt="">Meer Commerce</a><nav><a href="index.html">Home</a><a href="how-it-works.html" class=on>How it works</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="contact.html">Contact</a></nav></div></header>
+<div class="wrap"><div class="doc"><h1>How it works</h1>
+<ol class="steps">
+<li><b>Connect.</b> A team member clicks “Connect Pinterest”. Pinterest shows its consent screen listing the requested permissions; we press “Allow”.</li>
+<li><b>Authorize.</b> Pinterest sends us back to our <a href="callback.html">callback page</a> with a one-time code, which our tool exchanges for an access token over HTTPS.</li>
+<li><b>Choose boards.</b> The tool lists the boards on our own account (<code>boards:read</code>) so we pick where each product belongs.</li>
+<li><b>Schedule Pins.</b> For each product we choose an image, title, description and the product-page link, then the tool creates the Pin (<code>pins:write</code>) at its scheduled time.</li>
+<li><b>Disconnect any time.</b> Removing the app in Pinterest settings revokes access immediately; we then delete the stored token.</li></ol>
+<h2>Permissions requested</h2><ul><li><code>user_accounts:read</code> — show which account is connected.</li><li><code>boards:read</code>, <code>boards:write</code> — list our boards and create a new board for a product category.</li><li><code>pins:read</code>, <code>pins:write</code> — avoid duplicate Pins and create new ones.</li></ul>
+<h2>Posting rules we follow</h2><ul><li>Only images of products we sell, which we have the right to use.</li><li>Moderate daily volume, spaced out over time.</li><li>Accurate titles and descriptions; every link goes to the matching product page.</li><li>Pinterest's Developer Guidelines and Community Guidelines.</li></ul></div></div>
+<footer><div class="wrap"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="data-deletion.html">Data deletion</a><a href="contact.html">Contact</a><div style="margin-top:10px">© 2026 Meer Commerce. Not affiliated with or endorsed by Pinterest.</div></div></footer>
+</body></html>
