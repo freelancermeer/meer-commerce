@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Connecting · Meer Commerce Pin Scheduler</title><meta name="description" content="Meer Commerce Pin Scheduler — internal tool that schedules our own product images to our own Pinterest boards."><link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css"></head><body>
+<title>Connecting · Meer Commerce Pin Scheduler</title><meta name="description" content="Meer Commerce Pin Scheduler: internal tool that publishes and manages Pins for our own online stores and our own content websites (blogs and articles) on our own Pinterest accounts."><link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css"></head><body>
 <header><div class="wrap"><a class="brand" href="index.html"><img src="icon.svg" alt="">Meer Commerce</a><nav><a href="index.html">Home</a><a href="how-it-works.html">How it works</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="contact.html">Contact</a></nav></div></header>
 <div class="wrap"><div class="doc" id="box"><h1>Connecting to Pinterest…</h1><p>Please wait.</p></div></div>
 <script>
@@ -11,5 +11,6 @@ box.innerHTML='<h1>✅ Pinterest connected</h1><p>Authorization succeeded. The P
 document.getElementById('cp').onclick=()=>navigator.clipboard.writeText(code).then(()=>{document.getElementById('cp').textContent='Copied ✓'});}
 else{box.innerHTML='<h1>OAuth callback</h1><p>This page receives the one-time authorization code after you approve the Meer Commerce Pin Scheduler on Pinterest. Start the connection from the tool.</p>';}
 </script>
+
 <footer><div class="wrap"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="data-deletion.html">Data deletion</a><a href="contact.html">Contact</a><div style="margin-top:10px">© 2026 Meer Commerce. Not affiliated with or endorsed by Pinterest.</div></div></footer>
 </body></html>
